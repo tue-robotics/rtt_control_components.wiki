@@ -1,6 +1,6 @@
 Welcome to the rtt_control_components wiki!
 
-This a work in progress wiki, feel free to add and edit.
+This a work in progress wiki, feel free to add and edit. A first general idea of what should be documented here.
 
 Description of rtt_control_components
 - description of classes 	- all classes
@@ -10,6 +10,8 @@ Description of rtt_control_components
 - coding for orocos		- Hooks, triggering, priorities, port buffers, 
 - advanced coding for orocos	- Peers, Calling functions in other components, changing properties in other components
 
-Description of orocos scripting
+although the ops files are robot specific and specified in the robot specific packages the generic info should be in this wiki. 
+
+Description of orocos scripting:
 - step by step what should be in a .ops file, how to set properties, how to set global variables, 
 - how does a launch file work?
