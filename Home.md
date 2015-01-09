@@ -2,6 +2,8 @@ Welcome to the rtt_control_components wiki!
 
 This a work in progress wiki, feel free to add and edit. A first general idea of what should be documented here.
 
+[tutorial on servicerobot.cstwiki](http://servicerobot.cstwiki.wtb.tue.nl/index.php?title=Real-time_controllers_using_the_Orocos_Real-Time_Toolkit,_Soem_and_the_rtt_generic_components)
+
 Description of rtt_control_components
 - description of component classes - all classes
 - description of components	   - homing, supervisory, global reference generator etc (complicated and important components)
